@@ -14,15 +14,15 @@ x install ai-renamer
 
 ## Code insight
 
-Total: **9,932** lines of code across **69** files in the top 5 languages.
+Total: **12,392** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 7,395 | 646 | 786 | 65 |
+| JavaScript | 9,855 | 894 | 999 | 79 |
 | Yaml | 2,456 | 0 | 681 | 1 |
 | Json | 69 | 0 | 0 | 1 |
 | Dockerfile | 12 | 8 | 4 | 1 |
-| Markdown | 0 | 183 | 117 | 1 |
+| Markdown | 0 | 206 | 130 | 1 |
 
 ## Source
 
@@ -36,18 +36,18 @@ Total: **9,932** lines of code across **69** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 0 · **Commits**: 228
+- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 25 · **Open issues**: 0 · **Commits**: 259
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 93 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 93 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 93 |
-| last180d | 2026-06-16 | 0 | 0 | 0 | 0 | 0 | 93 |
-| 360d | 2025-12-18 | 0 | 0 | 0 | 0 | 0 | 93 |
-| last720d | 2024-12-23 | 0 | 0 | 0 | 7 | 0 | 94 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last720d | 2024-12-24 | 0 | 0 | 0 | 7 | 0 | 125 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for ai-renamer lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:41:38Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:31:51Z._
