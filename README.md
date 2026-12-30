@@ -32,7 +32,7 @@ Total: **12,392** lines of code across **83** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,147 · **Forks**: 146 · **Open issues**: 25 · **Contributors**: 2
+- **Stars**: 2,146 · **Forks**: 146 · **Open issues**: 25 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -42,12 +42,12 @@ Total: **12,392** lines of code across **83** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 31 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 124 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 124 |
-| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 124 |
-| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 124 |
-| last720d | 2025-01-08 | 0 | 0 | 0 | 7 | 0 | 125 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last720d | 2025-01-09 | 0 | 0 | 0 | 7 | 0 | 125 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for ai-renamer lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:58:25Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:35:39Z._
